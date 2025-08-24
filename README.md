@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Ayush 👋  
 
-<!--
-**ayushlenka/ayushlenka** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Software Engineer | UC Davis CS '26  
+🚀 Focused on **Full-Stack Development, Distributed Systems, and QA Automation**  
+📈 Previously @ Kinective & GlobalMed  
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## ⚡ About Me
+- 🎓 Senior at UC Davis (CS major, Class of 2026)  
+- 🛠️ Experienced with **React, Node.js, Spring Boot, FastAPI, PostgreSQL, MongoDB, AWS, Docker**  
+- 🤖 Passionate about **Distributed Systems, Backend Development, and Infrastructure**  
+- ⚽ Fun fact: I play soccer and am a huge FC Barcelona fan!  
+
+
+## 📫 Connect/Contact
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ayushlenka)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ayushlenka04@gmail.com)
+
